@@ -1,74 +1,70 @@
-# Jiddan's Journey (`jiddan-journey`)
+<div align="center">
 
-A personal website detailing the life journey, biodata, and Bekasi city exploration by **Jiddan Ibnu Ali** (Information Systems Student at Surabaya State University). Built with modern HTML5, Bootstrap 5, and customized glassmorphic CSS styled in a **Deep Slate & Patriot Cyan** color theme.
+<h1>Jiddan's Journey</h1>
 
----
+<p>
+  Multi-page static website presenting personal biodata, an education timeline, and a local guide to Bekasi City by Jiddan Ibnu Ali.
+</p>
 
-## 📖 About The Project
+<p>
+  <a href="index.html"><img src="https://img.shields.io/badge/HTML5-4_Pages-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5 4 Pages" /></a>
+  <a href="https://getbootstrap.com/"><img src="https://img.shields.io/badge/Bootstrap-5.3.3-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap 5.3.3" /></a>
+  <a href="css/index.css"><img src="https://img.shields.io/badge/CSS3-Custom_Theme-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3 Custom Theme" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-15803D?style=flat-square" alt="License MIT" /></a>
+</p>
 
-This website is dedicated to documenting Jiddan's personal life journey, education history, and showcasing the rich culture, cuisine, and landmarks of his hometown, **Bekasi City**. 
+<p>
+  <a href="#preview">Preview</a> &middot;
+  <a href="#pages-overview">Pages</a> &middot;
+  <a href="#highlights">Highlights</a> &middot;
+  <a href="#tech-stack">Tech Stack</a> &middot;
+  <a href="#quickstart">Quickstart</a> &middot;
+  <a href="#project-structure">Project Structure</a> &middot;
+  <a href="#license">License</a>
+</p>
 
-All 4 original core pages have been modernized with responsive layouts, high contrast readability, and optimized fast-loading assets:
+</div>
 
-1. **`index.html` (Home & Biodata)**
-   - Hero section introducing Jiddan with his profile picture.
-   - 3-column Biodata section: Personal bio, vertical stepper education timeline, and Rocky Balboa life motto.
-   - Quick navigation cards to Bekasi sections and social media links.
-2. **`profile.html` (Bekasi City Profile)**
-   - Interactive accordion explaining the history of Bekasi City from the Tarumanegara era to modern times.
-   - Commentary on the popular "Planet Bekasi" cultural meme.
-   - Geographic context of Bekasi as a strategic satellite city.
-3. **`food.html` (Bekasi Culinary Heritage)**
-   - Authentic traditional culinary items: *Sayur Gabus Pucung*, *Kue Dongkal*, *Kue Rangi*, and *Sop Janda*.
-4. **`destination.html` (Bekasi Destinations & Landmarks)**
-   - Popular hubs and districts: *Summarecon Bekasi*, *Harapan Indah*, *Galaxy*, and *Kranji*.
+`jiddan-journey` is a static personal website built with HTML5, custom CSS, Bootstrap 5.3, and AOS scroll animations. It combines a personal profile and education timeline for Jiddan Ibnu Ali (Information Systems student at Surabaya State University) with three dedicated pages covering the history, traditional food, and landmarks of Bekasi City.
 
----
-
-## 📸 Preview Screenshots
+## Preview
 
 ### Home & Biodata (`index.html`)
+
 ![Home Page Preview](image/preview-home-journey.jpg)
 
 ### Bekasi Destinations (`destination.html`)
+
 ![Destination Page Preview](image/preview-destination-journey.jpg)
 
----
+## Pages Overview
 
-## ⚡ Key Highlights
+| Page | Title | Content |
+| :--- | :--- | :--- |
+| `index.html` | Journey & Story | Hero introduction with portrait, 3-column biodata (`About Me`, vertical `Education Journey` timeline, `Life Motto`), Bekasi quick-access cards, and social links |
+| `profile.html` | Bekasi Patriot City | Collapsible accordion covering `History of Bekasi City`, the `Planet Bekasi` cultural reference, and `Where is Bekasi City Located` |
+| `food.html` | Traditional Bekasi Food | Card showcase of four local dishes: *Sayur Gabus Pucung*, *Kue Dongkal*, *Kue Rangi*, and *Sop Janda* |
+| `destination.html` | Bekasi Destinations | Card grid covering four Bekasi districts and hubs: *Summarecon Bekasi*, *Harapan Indah*, *Galaxy*, and *Kranji* |
 
-- **Visual & Typography Harmonization:** Deep Slate (`#0F172A`), Dark Navy Surface (`#1E293B`), Patriot Cyan (`#06B6D4`), and Warm Amber (`#F59E0B`) with Google Fonts (*Plus Jakarta Sans* & *Inter*).
-- **Glassmorphic Navigation:** Synchronized fixed-top navbar across all pages with `backdrop-filter: blur(16px)`, high-contrast white text, active page indicator, and brand avatar.
-- **Vertical Stepper Timeline:** A structured vertical stepper timeline illustrating educational milestones.
-- **Performance & Asset Compression:** 100% of image assets in `image/` are compressed to **< 300 KB per file** (reducing overall repository asset size from >24 MB to ~2 MB).
-- **Interactive UI:** Smooth transitions, responsive card grids, and mobile-optimized layouts.
+## Highlights
 
----
+- Unified dark palette across all four pages: Deep Slate (`#0F172A`), Dark Navy Surface (`#1E293B`), Patriot Cyan (`#06B6D4`), and Warm Amber (`#F59E0B`), paired with `Plus Jakarta Sans` and `Inter`.
+- Shared fixed-top navigation bar using `backdrop-filter: blur(16px)`, active-route indicators, and a brand avatar.
+- Vertical stepper timeline for educational milestones on the home page.
+- Compressed image assets inside `image/` (under `300 KB` per file) for fast static page loads with zero build step.
 
-## 📁 Project Structure
+## Tech Stack
 
-```text
-jiddan-journey/
-├── css/
-│   ├── index.css          # Styles for Home, Biodata timeline, Bekasi cards & Footer
-│   ├── profile.css        # Styles for Bekasi Profile & glassmorphic accordions
-│   ├── food.css           # Styles for Bekasi traditional food showcase
-│   └── destination.css    # Styles for Bekasi destination cards
-├── image/                 # Optimized images (< 300 KB each)
-├── index.html             # Main journey & biodata page
-├── profile.html           # Bekasi city profile page
-├── food.html              # Bekasi traditional culinary page
-├── destination.html       # Bekasi popular destinations page
-├── .gitignore             # Git ignore rules
-├── LICENSE                # MIT License
-└── README.md              # Project documentation
-```
+| Layer | Technology |
+| :--- | :--- |
+| Markup | HTML5 (4 standalone pages) |
+| Styling & Layout | Bootstrap `5.3.3` (CDN) + per-page CSS (`css/index.css`, `profile.css`, `food.css`, `destination.css`) |
+| Motion | AOS (`Animate On Scroll`) `2.3.1` |
+| Typography | Google Fonts (`Plus Jakarta Sans`, `Inter`) |
 
----
+## Quickstart
 
-## 💻 Running Locally
-
-This project is intended to be run locally. Clone the repository and serve the static files with any local HTTP server:
+No build tools or package installation are needed. Clone the repository and serve the static directory with any local HTTP server:
 
 ```bash
 git clone https://github.com/4jeeh/jiddan-journey.git
@@ -76,10 +72,26 @@ cd jiddan-journey
 python -m http.server 8090
 ```
 
-Then visit `http://localhost:8090` in your browser.
+Open `http://localhost:8090` in your browser.
 
----
+## Project Structure
 
-## 📄 License
+```text
+jiddan-journey/
+├── css/
+│   ├── index.css         # Home, biodata timeline, Bekasi cards, and footer styles
+│   ├── profile.css       # Bekasi profile and accordion styles
+│   ├── food.css          # Traditional food showcase styles
+│   └── destination.css   # Bekasi destination grid styles
+├── image/                # Optimized photography, portraits, and README previews
+├── index.html            # Home and biodata page
+├── profile.html          # Bekasi city profile page
+├── food.html             # Bekasi culinary showcase page
+├── destination.html      # Bekasi destinations page
+├── LICENSE               # MIT License
+└── README.md
+```
 
-Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for details.
+## License
+
+Released under the [MIT License](LICENSE).
