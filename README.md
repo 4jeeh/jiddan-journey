@@ -1,6 +1,30 @@
-# Jiddan Journey
+<div align="center">
 
-Aku Jiddan Ibnu Ali, mahasiswa Sistem Informasi di Universitas Negeri Surabaya. Di sini aku memperkenalkan proyek yang kubuat dan mengajak pembaca mengenal Bekasi, kota tempatku lahir.
+<img src="favicon.svg" width="64" alt="Monogram Jiddan Journey" />
+
+<h1>Jiddan Journey</h1>
+
+<p>
+  Situs profil personal, portofolio proyek pilihan (Satlab dan Inkflow), serta jurnal cerita, kuliner, dan destinasi Bekasi karya Jiddan Ibnu Ali.
+</p>
+
+<p>
+  <a href="index.html"><img src="https://img.shields.io/badge/HTML5-4_Halaman-244C40?style=flat-square&logo=html5&logoColor=white" alt="HTML5 4 Halaman" /></a>
+  <a href="css/site.css"><img src="https://img.shields.io/badge/CSS3-Editorial_Layout-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3 Editorial Layout" /></a>
+  <a href="site.js"><img src="https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=141414" alt="Vanilla JavaScript" /></a>
+  <a href="#pemeriksaan-lokal"><img src="https://img.shields.io/badge/Tes-Lint_%2B_Node_%2B_Axe-16A34A?style=flat-square" alt="Lint, tes struktur, dan browser axe lulus" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Lisensi-MIT-15803D?style=flat-square" alt="Lisensi MIT" /></a>
+</p>
+
+<p>
+  <a href="#isi-situs">Isi Situs</a> &middot;
+  <a href="#menjalankan-situs">Instalasi</a> &middot;
+  <a href="#pemeriksaan-lokal">Pemeriksaan</a> &middot;
+  <a href="#hosting-statis">Hosting</a> &middot;
+  <a href="#sumber-dan-lisensi">Lisensi</a>
+</p>
+
+</div>
 
 ![Beranda dengan potret Jiddan dan tautan ke proyek serta cerita Bekasi](docs/beranda.jpg)
 
@@ -27,7 +51,7 @@ Buka [beranda lokal](http://127.0.0.1:8090/). Situs memakai empat berkas HTML st
 
 - `css/site.css` mengatur warna, tipografi, navigasi, fokus, dan gerak. Tata letak beranda ada di `css/home.css`, sedangkan ketiga tulisan Bekasi berbagi `css/journal.css`.
 - `site.js` menangani menu ringkas dan dialog pratinjau proyek. Saat JavaScript mati, tautan navigasi tetap terlihat dan tangkapan layar bisa dibuka langsung. Tekan Esc untuk menutup menu atau dialog.
-- `image/` menyimpan JPEG lama. `images/` berisi turunan WebP, pratinjau sosial 1200 × 630, dan lisensi tangkapan layar. Saat menambah foto, pertahankan berkas asal, orientasi, dan rasio. Sertakan dimensi, teks alternatif, dan ukuran sumber responsif.
+- `images/` berisi turunan WebP, pratinjau sosial 1200 × 630, dan lisensi tangkapan layar. Saat menambah foto, pertahankan berkas asal, orientasi, dan rasio. Sertakan dimensi, teks alternatif, dan ukuran sumber responsif.
 - Tautan ke `#biodata`, `#bekasi`, `#socialmedia`, serta ketiga fragmen lama di `profile.html` tetap berlaku. Ubah navigasi bersama di keempat berkas bila tujuan berubah.
 
 ## Pemeriksaan lokal
