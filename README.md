@@ -1,97 +1,61 @@
-<div align="center">
+# Jiddan Journey
 
-<h1>Jiddan's Journey</h1>
+Aku Jiddan Ibnu Ali, mahasiswa Sistem Informasi di Universitas Negeri Surabaya. Di sini aku memperkenalkan proyek yang kubuat dan mengajak pembaca mengenal Bekasi, kota tempatku lahir.
 
-<p>
-  Multi-page static website presenting personal biodata, an education timeline, and a local guide to Bekasi City by Jiddan Ibnu Ali.
-</p>
+![Beranda dengan potret Jiddan dan tautan ke proyek serta cerita Bekasi](docs/beranda.jpg)
 
-<p>
-  <a href="index.html"><img src="https://img.shields.io/badge/HTML5-4_Pages-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5 4 Pages" /></a>
-  <a href="https://getbootstrap.com/"><img src="https://img.shields.io/badge/Bootstrap-5.3.3-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap 5.3.3" /></a>
-  <a href="css/index.css"><img src="https://img.shields.io/badge/CSS3-Custom_Theme-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3 Custom Theme" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-15803D?style=flat-square" alt="License MIT" /></a>
-</p>
+[Lihat tampilan ponsel](docs/ponsel.jpg)
 
-<p>
-  <a href="#preview">Preview</a> &middot;
-  <a href="#pages-overview">Pages</a> &middot;
-  <a href="#highlights">Highlights</a> &middot;
-  <a href="#tech-stack">Tech Stack</a> &middot;
-  <a href="#quickstart">Quickstart</a> &middot;
-  <a href="#project-structure">Project Structure</a> &middot;
-  <a href="#license">License</a>
-</p>
+## Isi situs
 
-</div>
+| Halaman | Isi |
+| --- | --- |
+| [Beranda](index.html) | Perjalanan sekolah, moto, Satlab, Inkflow, dan kontak. |
+| [Cerita Bekasi](profile.html) | Cerita di balik julukan “Planet Bekasi”, sejarah Kota Patriot, dan letak kota. |
+| [Kuliner](food.html) | Sayur gabus pucung, kue dongkal, kue rangi, dan sop janda. |
+| [Destinasi](destination.html) | Summarecon, Harapan Indah, Galaxy, dan Kranji dalam empat foto. |
 
-`jiddan-journey` is a static personal website built with HTML5, custom CSS, Bootstrap 5.3, and AOS scroll animations. It combines a personal profile and education timeline for Jiddan Ibnu Ali (Information Systems student at Surabaya State University) with three dedicated pages covering the history, traditional food, and landmarks of Bekasi City.
+## Menjalankan situs
 
-## Preview
+Buka `index.html` langsung atau jalankan server lokal dari direktori proyek.
 
-### Home & Biodata (`index.html`)
-
-![Home Page Preview](image/preview-home-journey.jpg)
-
-### Bekasi Destinations (`destination.html`)
-
-![Destination Page Preview](image/preview-destination-journey.jpg)
-
-## Pages Overview
-
-| Page | Title | Content |
-| :--- | :--- | :--- |
-| `index.html` | Journey & Story | Hero introduction with portrait, 3-column biodata (`About Me`, vertical `Education Journey` timeline, `Life Motto`), Bekasi quick-access cards, and social links |
-| `profile.html` | Bekasi Patriot City | Collapsible accordion covering `History of Bekasi City`, the `Planet Bekasi` cultural reference, and `Where is Bekasi City Located` |
-| `food.html` | Traditional Bekasi Food | Card showcase of four local dishes: *Sayur Gabus Pucung*, *Kue Dongkal*, *Kue Rangi*, and *Sop Janda* |
-| `destination.html` | Bekasi Destinations | Card grid covering four Bekasi districts and hubs: *Summarecon Bekasi*, *Harapan Indah*, *Galaxy*, and *Kranji* |
-
-## Highlights
-
-- Unified dark palette across all four pages: Deep Slate (`#0F172A`), Dark Navy Surface (`#1E293B`), Patriot Cyan (`#06B6D4`), and Warm Amber (`#F59E0B`), paired with `Plus Jakarta Sans` and `Inter`.
-- Shared fixed-top navigation bar using `backdrop-filter: blur(16px)`, active-route indicators, and a brand avatar.
-- Vertical stepper timeline for educational milestones on the home page.
-- Compressed image assets inside `image/` (under `300 KB` per file) for fast static page loads with zero build step.
-
-## Tech Stack
-
-| Layer | Technology |
-| :--- | :--- |
-| Markup | HTML5 (4 standalone pages) |
-| Styling & Layout | Bootstrap `5.3.3` (CDN) + per-page CSS (`css/index.css`, `profile.css`, `food.css`, `destination.css`) |
-| Motion | AOS (`Animate On Scroll`) `2.3.1` |
-| Typography | Google Fonts (`Plus Jakarta Sans`, `Inter`) |
-
-## Quickstart
-
-No build tools or package installation are needed. Clone the repository and serve the static directory with any local HTTP server:
-
-```bash
-git clone https://github.com/4jeeh/jiddan-journey.git
-cd jiddan-journey
-python -m http.server 8090
+```sh
+python -m http.server 8090 --bind 127.0.0.1
 ```
 
-Open `http://localhost:8090` in your browser.
+Buka [beranda lokal](http://127.0.0.1:8090/). Situs memakai empat berkas HTML statis. Semua gambar, huruf, CSS, dan JavaScript tersedia secara lokal. Tidak ada tahap kompilasi.
 
-## Project Structure
+- `css/site.css` mengatur warna, tipografi, navigasi, fokus, dan gerak. Tata letak beranda ada di `css/home.css`, sedangkan ketiga tulisan Bekasi berbagi `css/journal.css`.
+- `site.js` menangani menu ringkas dan dialog pratinjau proyek. Saat JavaScript mati, tautan navigasi tetap terlihat dan tangkapan layar bisa dibuka langsung. Tekan Esc untuk menutup menu atau dialog.
+- `image/` menyimpan JPEG lama. `images/` berisi turunan WebP, pratinjau sosial 1200 × 630, dan lisensi tangkapan layar. Saat menambah foto, pertahankan berkas asal, orientasi, dan rasio. Sertakan dimensi, teks alternatif, dan ukuran sumber responsif.
+- Tautan ke `#biodata`, `#bekasi`, `#socialmedia`, serta ketiga fragmen lama di `profile.html` tetap berlaku. Ubah navigasi bersama di keempat berkas bila tujuan berubah.
 
-```text
-jiddan-journey/
-├── css/
-│   ├── index.css         # Home, biodata timeline, Bekasi cards, and footer styles
-│   ├── profile.css       # Bekasi profile and accordion styles
-│   ├── food.css          # Traditional food showcase styles
-│   └── destination.css   # Bekasi destination grid styles
-├── image/                # Optimized photography, portraits, and README previews
-├── index.html            # Home and biodata page
-├── profile.html          # Bekasi city profile page
-├── food.html             # Bekasi culinary showcase page
-├── destination.html      # Bekasi destinations page
-├── LICENSE               # MIT License
-└── README.md
+## Pemeriksaan lokal
+
+Alat uji memakai Node.js 22.22.2+, 24.15+ atau 26+ dan Chrome terpasang. Hanya pengujian yang memerlukan paket npm. Di PowerShell, gunakan perintah berikut.
+
+```powershell
+npm.cmd ci
+npm.cmd run lint
+npm.cmd test
+npm.cmd run test:browser
 ```
 
-## License
+Pada Linux atau macOS gunakan `npm`. Untuk pengujian Edge di PowerShell, atur `$env:BROWSER_CHANNEL = 'msedge'` sebelum menjalankan `npm.cmd run test:browser`.
 
-Released under the [MIT License](LICENSE).
+Lint memeriksa HTML, CSS, dan JavaScript. Tes struktur memeriksa nama berkas, fragmen, metadata, dan aset gambar. Tes browser menjalankan server sementara di bawah jalur `/jiddan-journey/`, lalu menguji enam lebar layar dari 320 sampai 1440 piksel, navigasi tanpa JavaScript, menu, tautan, dialog, keyboard, preferensi gerak, dan aturan aksesibilitas axe. Pemeriksaan otomatis tetap perlu dilengkapi peninjauan visual dan uji pembaca layar.
+
+## Hosting statis
+
+Struktur relatif mendukung situs di subdirektori seperti GitHub Pages. Untuk menyajikan situs, gunakan keempat berkas HTML, `site.js`, `favicon.svg`, `css/`, `fonts/`, dan `images/`. Folder `node_modules/` tidak diperlukan.
+
+Alamat publik belum ditetapkan. Setelah alamat final diketahui, gunakan URL absolut untuk `og:image`, `og:url` dan canonical tiap halaman, lalu buat sitemap dengan alamat yang sama. Untuk situs di subdirektori, aturan `robots.txt` dikelola di akar domain. Uji pratinjau sosial di alamat publik sebelum membagikan tautan.
+
+## Sumber dan lisensi
+
+Kode situs menggunakan [lisensi MIT](LICENSE). Young Serif dan Source Serif 4 menggunakan SIL Open Font License. Salinan lisensi ada di [Young Serif](fonts/young-serif-OFL.txt) dan [Source Serif 4](fonts/source-serif-4-OFL.txt).
+
+- [Satlab](https://github.com/4jeeh/satlab) dan [Inkflow](https://github.com/4jeeh/inkflow) memakai tangkapan layar dokumentasi publik yang dikonversi ke WebP. [Sumber Satlab](https://github.com/4jeeh/satlab/blob/1b0d8a4e4be160213c330851235356494c1989fe/docs/preview-desktop.jpg) dan [lisensinya](images/satlab-LICENSE.txt). [Sumber Inkflow](https://github.com/4jeeh/inkflow/blob/30d22802ee1c94b50e3196d454f711383dc30aea/docs/preview-dashboard.jpg) dan [lisensinya](images/inkflow-LICENSE.txt). Angka pada tampilan Inkflow adalah data demo.
+- [Halte Pasar Modern Harapan Indah](https://commons.wikimedia.org/wiki/File:Full_Perspective_of_Pasar_Modern_Harapan_Indah_Transjakarta_stop,_2023.jpg) oleh Fikri RA dan [Stasiun Kranji](https://commons.wikimedia.org/wiki/File:Stasiun_Kranji_2024.jpg) oleh FikriAkbar10. Keduanya disajikan dengan penyesuaian ukuran dan format di bawah [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- Foto lain berasal dari arsip situs. Informasi pembuat dan lisensi sebagian foto belum tercantum di arsip. Periksa asal dan izin foto sebelum menggunakannya di luar proyek ini.
+- Riwayat nama Bekasi merujuk pada [Dinas Pendidikan Kota Bekasi](https://disdik.bekasikota.go.id/halaman/detail/sejarah-pembentukan). Penjelasan “Planet Bekasi” ditulis dari sudut pandang pribadi.

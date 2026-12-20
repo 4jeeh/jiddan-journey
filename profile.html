@@ -1,176 +1,193 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Profile — Bekasi Patriot City | Jiddan Ibnu Ali</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
-      crossorigin="anonymous"
-    />
-    <link rel="stylesheet" href="css/profile.css" />
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cerita Bekasi · Jiddan Journey</title>
+    <meta
+      name="description"
+      content="Kenapa Bekasi disebut planet lain? Ini ceritaku tentang cuaca di kota kelahiranku, sejarah Kota Patriot dan letaknya di timur Jakarta."
+    >
+    <meta name="theme-color" content="#eeecea">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:site_name" content="Jiddan Journey">
+    <meta property="og:title" content="Cerita Bekasi · Jiddan Journey">
+    <meta
+      property="og:description"
+      content="Kenapa Bekasi disebut planet lain? Ini ceritaku tentang cuaca di kota kelahiranku, sejarah Kota Patriot dan letaknya di timur Jakarta."
+    >
+    <meta property="og:image" content="images/share-profile.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Cerita Bekasi · Jiddan Journey">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="css/journal.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Cerita Bekasi · Jiddan Journey",
+        "inLanguage": "id",
+        "description": "Kenapa Bekasi disebut planet lain? Ini ceritaku tentang cuaca di kota kelahiranku, sejarah Kota Patriot dan letaknya di timur Jakarta.",
+        "author": {
+          "@type": "Person",
+          "name": "Jiddan Ibnu Ali"
+        }
+      }
+    </script>
   </head>
-  <body>
-    <header class="site-navbar fixed-top">
-      <div class="navbar-inner">
-        <a class="brand-profile" href="index.html">
+  <body id="home" class="journal profile">
+    <a class="skip" href="#konten">Lewati navigasi</a>
+    <header class="masthead">
+      <nav aria-label="Navigasi utama">
+        <a class="brand" href="index.html">Jiddan Journey</a>
+        <button class="menu" type="button" aria-expanded="false" aria-controls="navigation" hidden>
+          Menu
+        </button>
+        <div id="navigation">
+          <a href="index.html#biodata">Tentang</a>
+          <a href="index.html#proyek">Proyek</a>
+          <a href="profile.html" aria-current="page">Bekasi</a>
+          <a href="#socialmedia">Kontak</a>
+        </div>
+      </nav>
+    </header>
+    <script src="site.js"></script>
+    <main id="konten" tabindex="-1">
+      <div class="journal-cover">
+        <div class="journal-title">
+          <h1>Cerita Bekasi</h1>
+          <p>
+            Kota tempatku lahir punya dua julukan. Satu dari sejarah, satu lagi dari candaan.
+          </p>
+        </div>
+        <img
+          class="city-sign"
+          src="images/kota-bekasi-1920.webp"
+          srcset="
+            images/kota-bekasi-640.webp   640w,
+            images/kota-bekasi-1200.webp 1200w,
+            images/kota-bekasi-1920.webp 1920w
+          "
+          sizes="100vw"
+          width="1920"
+          height="1080"
+          alt="Tulisan Kota Bekasi menyala di antara pepohonan pada malam hari."
+          fetchpriority="high"
+        >
+      </div>
+      <nav class="topics" aria-label="Daftar isi">
+        <a href="#how-does-it-work">Planet Bekasi</a>
+        <a href="#overview">Kota Patriot</a>
+        <a href="#inspiration">Di timur Jakarta</a>
+      </nav>
+      <article class="story" id="how-does-it-work">
+        <h2>Planet Bekasi</h2>
+        <figure>
           <img
-            src="image/profileImage.jpg"
-            alt="Jiddan Ibnu Ali"
-            class="brand-avatar"
-            width="36"
-            height="36"
-          />
-          <span>Jiddan Ibnu Ali</span>
-        </a>
-        <ul class="nav nav-underline justify-content-end mb-0">
-          <li class="nav-item">
-            <a class="nav-link" href="index.html">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="index.html#biodata">Biodata</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="index.html#bekasi">Bekasi</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="profile.html">Profile</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="food.html">Food</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="destination.html">Destination</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="index.html#socialmedia">Social Media</a>
-          </li>
+            src="images/summarecon-malam-750.webp"
+            srcset="images/summarecon-malam-450.webp 450w, images/summarecon-malam-750.webp 750w"
+            sizes="(min-width: 90rem) 700px, (min-width: 56rem) 47vw, 92vw"
+            width="750"
+            height="500"
+            alt="Lampu merah dan biru menerangi struktur berbentuk piramida terbalik di Summarecon."
+            loading="lazy"
+            decoding="async"
+          >
+          <figcaption>Summarecon Bekasi setelah gelap.</figcaption>
+        </figure>
+        <div>
+          <p>
+            Katanya, ke Bekasi itu seperti pergi ke planet lain. Kalau menurutku, salah satu alasan
+            lelucon itu bertahan adalah cuaca.
+          </p>
+          <p>
+            Di tempat lain, musim hujan sudah datang. Ada yang sampai kebanjiran. Sementara itu, di
+            Bekasi matahari masih terasa menyengat. Begitulah caraku memahami julukan “Planet Bekasi”.
+          </p>
+        </div>
+      </article>
+      <article class="story" id="overview">
+        <h2>Kota Patriot</h2>
+        <figure>
+          <img
+            src="images/monumen-750.webp"
+            srcset="images/monumen-450.webp 450w, images/monumen-750.webp 750w"
+            sizes="(min-width: 90rem) 700px, (min-width: 56rem) 47vw, 92vw"
+            width="750"
+            height="500"
+            alt="Monumen dengan dua pilar menjulang di antara pepohonan."
+            loading="lazy"
+            decoding="async"
+          >
+          <figcaption>Monumen di Bekasi.</figcaption>
+        </figure>
+        <div>
+          <p>
+            Jauh sebelum ada julukan “Planet Bekasi”, nama kota ini sudah punya kaitan dengan sungai.
+            Menurut <a href="https://disdik.bekasikota.go.id/halaman/detail/sejarah-pembentukan">Dinas
+            Pendidikan Kota Bekasi</a>, nama Bagasasi berkaitan dengan Candrabaga, sungai yang disebut
+            dalam Prasasti Tugu dari masa Tarumanagara.
+          </p>
+          <p>
+            Sebutan Kota Patriot mengingatkan kita pada peran Bekasi dalam perjuangan mempertahankan
+            kemerdekaan Indonesia.
+          </p>
+        </div>
+      </article>
+      <article class="story" id="inspiration">
+        <h2>Di timur Jakarta</h2>
+        <figure>
+          <img
+            src="images/arah-bekasi-1600.webp"
+            srcset="
+              images/arah-bekasi-224.webp   224w,
+              images/arah-bekasi-640.webp   640w,
+              images/arah-bekasi-1100.webp 1100w,
+              images/arah-bekasi-1600.webp 1600w
+            "
+            sizes="(min-width: 90rem) 700px, (min-width: 56rem) 47vw, 92vw"
+            width="1600"
+            height="920"
+            alt="Penunjuk arah ke Bantar Gebang, Bulak Kapal, Terminal Bekasi, dan Tambun."
+            loading="lazy"
+            decoding="async"
+          >
+          <figcaption>Arah ke Terminal Bekasi dan Tambun.</figcaption>
+        </figure>
+        <div>
+          <p>
+            Kota Bekasi berada di Jawa Barat dan berbatasan langsung dengan Jakarta di sisi barat.
+            Kawasan permukiman, pusat belanja, dan industri berdampingan di wilayah Bekasi.
+          </p>
+          <p>
+            Jalur kereta komuter dan jalan tol menghubungkan Bekasi dengan Jakarta. Salah satu tempat
+            untuk melihat hubungan kedua kota itu adalah
+            <a href="destination.html#kranji">Stasiun Kranji</a>.
+          </p>
+        </div>
+      </article>
+      <nav aria-label="Bacaan lain di Bekasi" class="more">
+        <a class="arrow-link" href="food.html">Kuliner</a>
+          <a class="arrow-link" href="destination.html">Destinasi</a>
+      </nav>
+    </main>
+    <footer id="socialmedia">
+      <div class="end">
+        <h2>Kontak</h2>
+        <ul class="social">
+          <li><a class="arrow-link" href="https://github.com/4jeeh">GitHub</a></li>
+          <li><a class="arrow-link" href="https://www.instagram.com/jiddan.all/">Instagram</a></li>
+          <li><a class="arrow-link" href="https://www.tiktok.com/@anaknyabapakaliii">TikTok</a></li>
         </ul>
       </div>
-    </header>
-
-    <div class="carousel-caption text-center" data-aos="fade-down">
-      <h5>Bekasi</h5>
-      <p>Patriot City</p>
-    </div>
-
-    <main>
-      <h1 class="text-center" data-aos="fade-down" data-aos-duration="800">
-        About Bekasi
-      </h1>
-      <p class="page-subtitle" data-aos="fade-up" data-aos-duration="800">
-        Explore the history, identity, and strategic geography of Bekasi City.
-      </p>
-
-      <section
-        class="accordion is-open"
-        id="overview"
-        data-aos="fade-up"
-        data-aos-duration="700"
-      >
-        <h1 class="title"><a href="#overview">History of Bekasi City</a></h1>
-        <div class="content">
-          <div class="wrapper">
-            <p>
-              <strong
-                >Bekasi, which was originally part of the Tarumanegara Kingdom
-                in the 5th century,</strong
-              >
-              is one of the fastest growing cities in Indonesia. Its name comes
-              from the Sanskrit word “bhagasasi”, meaning “sun”, symbolizing the
-              vibrancy and vitality of the city. The city has played a strategic
-              role in Indonesian history, especially as a key location in the
-              struggle for independence against Dutch colonialism in the 20th
-              century. With its location bordering Jakarta to the west, Bekasi
-              is now known as the “Patriot City” and has transformed into a
-              significant industrial, residential and commercial center,
-              reflecting the dynamic growth of modern urban Indonesia.
-              <code>`liputan-majalah9`</code>Bekasi, August 17, 2024.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section
-        class="accordion"
-        id="how-does-it-work"
-        data-aos="fade-up"
-        data-aos-duration="800"
-      >
-        <h1 class="title"><a href="#how-does-it-work">Planet Bekasi</a></h1>
-        <div class="content">
-          <div class="wrapper">
-            <p>
-              <strong>Why is Bekasi called another planet?</strong> According to
-              my understanding, this is a meme. Initially, Bekasi was referred
-              to as another planet because the weather is very different from
-              other areas that are even further away from Bekasi. When other
-              areas have entered the rainy season and floods, Bekasi is actually
-              very hot. So Bekasi was nicknamed another planet. Most people
-              agreed and liked this nickname.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section
-        class="accordion"
-        id="inspiration"
-        data-aos="fade-up"
-        data-aos-duration="900"
-      >
-        <h1 class="title">
-          <a href="#inspiration">Where is Bekasi City Located</a>
-        </h1>
-        <div class="content">
-          <div class="wrapper">
-            <p>
-              <strong>Bekasi is a city in the province of West Java,</strong>
-              Indonesia, and is located east of Jakarta. The city is in the
-              lowlands, directly bordering DKI Jakarta to the west, and is one
-              of the largest satellite cities in the Jabodetabek area. Bekasi is
-              known as an industrial and residential city, and has many
-              residential areas and modern shopping centers. Its proximity to
-              Jakarta makes it a preferred residence for many workers who work
-              in the capital city. The development of transportation
-              infrastructure such as toll roads and commuter trains has further
-              improved Bekasi's connectivity with surrounding cities.
-            </p>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-      crossorigin="anonymous"
-    ></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-      AOS.init({ duration: 750, once: true });
-      document.querySelectorAll(".accordion .title a").forEach((link) => {
-        link.addEventListener("click", (e) => {
-          e.preventDefault();
-          const section = link.closest(".accordion");
-          const isOpen = section.classList.contains("is-open");
-          document.querySelectorAll(".accordion").forEach((acc) => {
-            acc.classList.remove("is-open");
-          });
-          if (!isOpen) {
-            section.classList.add("is-open");
-          }
-        });
-      });
-    </script>
+      <div class="colophon">
+        <a class="wordmark" href="index.html">Jiddan Journey</a>
+        <a class="back" href="#home">Kembali ke atas</a>
+      </div>
+    </footer>
   </body>
 </html>

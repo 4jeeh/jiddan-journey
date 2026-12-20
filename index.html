@@ -1,311 +1,258 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Jiddan Ibnu Ali — Journey & Story</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
-      crossorigin="anonymous"
-    />
-    <link rel="stylesheet" href="css/index.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
-      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Jiddan Ibnu Ali · Jiddan Journey</title>
+    <meta
+      name="description"
+      content="Aku Jiddan, mahasiswa Sistem Informasi asal Bekasi. Lihat proyek yang kubuat, dari simulasi orbit Satlab sampai jurnal keuangan Inkflow, lalu kenali kota asalku."
+    >
+    <meta name="theme-color" content="#eeecea">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:site_name" content="Jiddan Journey">
+    <meta property="og:title" content="Jiddan Ibnu Ali · Jiddan Journey">
+    <meta
+      property="og:description"
+      content="Aku Jiddan, mahasiswa Sistem Informasi asal Bekasi. Lihat proyek yang kubuat, dari simulasi orbit Satlab sampai jurnal keuangan Inkflow, lalu kenali kota asalku."
+    >
+    <meta property="og:image" content="images/share-index.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Jiddan Ibnu Ali · Jiddan Journey">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="css/home.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Jiddan Ibnu Ali",
+        "sameAs": [
+          "https://github.com/4jeeh",
+          "https://www.instagram.com/jiddan.all/",
+          "https://www.tiktok.com/@anaknyabapakaliii"
+        ],
+        "birthPlace": {
+          "@type": "Place",
+          "name": "Bekasi, Jawa Barat, Indonesia"
+        },
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "Universitas Negeri Surabaya"
+        }
+      }
+    </script>
   </head>
-  <body>
-    <header class="site-navbar fixed-top">
-      <div class="navbar-inner">
-        <a class="brand-profile" href="index.html">
-          <img
-            src="image/profileImage.jpg"
-            alt="Jiddan Ibnu Ali"
-            class="brand-avatar"
-            width="36"
-            height="36"
-          />
-          <span>Jiddan Ibnu Ali</span>
-        </a>
-        <ul class="nav nav-underline justify-content-end mb-0">
-          <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#home">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#biodata">Biodata</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#bekasi">Bekasi</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="profile.html">Profile</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="food.html">Food</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="destination.html">Destination</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#socialmedia">Social Media</a>
-          </li>
+  <body id="home" class="home">
+    <a class="skip" href="#konten">Lewati navigasi</a>
+    <header class="masthead">
+      <nav aria-label="Navigasi utama">
+        <a class="brand" href="#home" aria-current="page">Jiddan Journey</a>
+        <button class="menu" type="button" aria-expanded="false" aria-controls="navigation" hidden>
+          Menu
+        </button>
+        <div id="navigation">
+          <a href="#biodata">Tentang</a>
+          <a href="#proyek">Proyek</a>
+          <a href="profile.html">Bekasi</a>
+          <a href="#socialmedia">Kontak</a>
+        </div>
+      </nav>
+    </header>
+    <script src="site.js"></script>
+    <main id="konten" tabindex="-1">
+      <div class="opening">
+        <img
+          class="portrait"
+          src="images/jiddan-800.webp"
+          srcset="images/jiddan-480.webp 480w, images/jiddan-800.webp 800w"
+          sizes="(min-width: 56rem) 50vw, 100vw"
+          width="800"
+          height="800"
+          alt="Jiddan berdiri membelakangi kamera, menghadap awan yang diterangi matahari."
+          fetchpriority="high"
+        >
+        <div class="cover">
+          <div class="intro">
+            <h1>Jiddan <span>Ibnu Ali</span></h1>
+            <p>
+              Aku lahir di Bekasi. Sekarang aku kuliah Sistem Informasi di Universitas Negeri Surabaya.
+            </p>
+            <a href="#proyek" class="action down">Lihat proyekku</a>
+          </div>
+          <a class="teaser" href="profile.html#how-does-it-work">
+            <img
+              src="images/arah-bekasi-224.webp"
+              width="224"
+              height="129"
+              alt=""
+              loading="lazy"
+              decoding="async"
+            >
+            <span><small>Catatan dari kota asal</small>Kenapa disebut “Planet Bekasi”?</span>
+          </a>
+        </div>
+        <section class="bio" id="biodata">
+          <h2>Dari Bekasi ke Surabaya</h2>
+          <p>
+            Aku lahir pada 23 Januari 2006 di Bekasi. Di sana aku bersekolah sampai lulus SMA, lalu
+            melanjutkan kuliah di Surabaya.
+          </p>
+          <p>
+            Aku suka memecahkan masalah lewat kode. Ambil contoh sederhana. Kalau sebagian saldo sudah
+            kusisihkan untuk menabung, berapa yang masih bisa kubelanjakan? Di Inkflow, aku membuat
+            kedua angka itu terlihat terpisah.
+          </p>
+          <h3>Pendidikan</h3>
+          <ol class="education">
+            <li>SD Islam Darurrahman</li>
+            <li>SMP Islam Al-Musthafawiyah</li>
+            <li>SMA Negeri 12 Bekasi</li>
+            <li>Sistem Informasi, Universitas Negeri Surabaya</li>
+          </ol>
+          <details>
+            <summary>Moto yang kupegang</summary>
+            <blockquote lang="en">
+              <p>
+                “Nobody is gonna hit as hard as life, but it ain’t how hard you can hit. It’s how hard
+                you can get hit and keep moving forward. It’s how much you can take, and keep moving
+                forward. That’s how winning is done.”
+              </p>
+            </blockquote>
+            <p>Rocky Balboa</p>
+          </details>
+        </section>
+      </div>
+      <section id="proyek" class="projects">
+        <h2>Proyek pilihan</h2>
+        <article class="project">
+          <a class="screen" href="images/satlab-1440.webp" aria-label="Perbesar tampilan Satlab">
+            <img
+              src="images/satlab-1440.webp"
+              srcset="images/satlab-720.webp 720w, images/satlab-1440.webp 1440w"
+              sizes="(min-width: 90rem) 760px, (min-width: 56rem) 51vw, 94vw"
+              width="1440"
+              height="900"
+              alt="Bumi, lintasan Satlab-01, dan panel data orbit di simulator Satlab."
+              loading="lazy"
+              decoding="async"
+            >
+          </a>
+          <div>
+            <h3>Satlab</h3>
+            <p>
+              Berapa lama satelit mengitari Bumi kalau orbitnya lebih tinggi? Di Satlab, kamu bisa
+              mengubah ketinggian dan kemiringan orbit, mengikuti satelit dengan kamera, lalu
+              membandingkan waktu tempuhnya.
+            </p>
+            <p class="tools">Three.js dan WebGL 2</p>
+            <div class="links">
+              <a class="arrow-link" href="https://4jeeh.github.io/satlab/">Coba Satlab</a>
+              <a class="arrow-link" href="https://github.com/4jeeh/satlab">Kode Satlab</a>
+            </div>
+          </div>
+        </article>
+        <article class="project">
+          <a class="screen" href="images/inkflow-1440.webp" aria-label="Perbesar tampilan Inkflow">
+            <img
+              src="images/inkflow-1440.webp"
+              srcset="images/inkflow-720.webp 720w, images/inkflow-1440.webp 1440w"
+              sizes="(min-width: 90rem) 760px, (min-width: 56rem) 51vw, 94vw"
+              width="1440"
+              height="1197"
+              alt="Dasbor demo Inkflow dengan arus kas enam bulan dan saldo tiap dompet."
+              loading="lazy"
+              decoding="async"
+            >
+          </a>
+          <div>
+            <h3>Inkflow</h3>
+            <p>
+              Di jurnal keuangan ini, memindahkan uang antardompet tidak menambah pengeluaran. Setiap
+              transfer mengubah saldo dua dompet sekaligus. Kamu bisa mencoba data contoh dan menyimpan
+              catatan pribadi di peramban tanpa membuat akun.
+            </p>
+            <p class="tools">React, TypeScript dan Zod</p>
+            <a class="arrow-link" href="https://github.com/4jeeh/inkflow">Kode dan panduan Inkflow</a>
+          </div>
+        </article>
+      </section>
+      <dialog aria-labelledby="preview-name">
+        <div class="viewer">
+          <p id="preview-name">Tampilan proyek</p>
+          <form method="dialog"><button type="submit" autofocus>Tutup</button></form>
+        </div>
+        <div class="preview"></div>
+      </dialog>
+      <section class="city" id="bekasi">
+        <img
+          src="images/summarecon-900.webp"
+          srcset="images/summarecon-480.webp 480w, images/summarecon-900.webp 900w"
+          sizes="(min-width: 56rem) 50vw, 100vw"
+          width="900"
+          height="1125"
+          alt="Pemandangan dari atas bundaran Summarecon dan jalanan Bekasi saat langit berwarna kuning."
+          loading="lazy"
+          decoding="async"
+        >
+        <div>
+          <h2>Planet Bekasi</h2>
+          <p>
+            Di Satlab, aku bisa melihat Bumi dari orbit. Kalau mendengar orang bilang Bekasi itu planet
+            lain, aku justru ingat panasnya kota tempatku lahir.
+          </p>
+          <a class="arrow-link" href="profile.html">Baca cerita Bekasi</a>
+          <ul class="routes">
+            <li>
+              <a class="teaser" href="food.html">
+                <img
+                  src="images/dongkal-750.webp"
+                  srcset="images/dongkal-450.webp 450w, images/dongkal-750.webp 750w"
+                  sizes="110px"
+                  width="750"
+                  height="500"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                >
+                <span>Kuliner</span>
+              </a>
+            </li>
+            <li>
+              <a class="teaser" href="destination.html">
+                <img
+                  src="images/summarecon-malam-750.webp"
+                  srcset="images/summarecon-malam-450.webp 450w, images/summarecon-malam-750.webp 750w"
+                  sizes="110px"
+                  width="750"
+                  height="500"
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                >
+                <span>Destinasi</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <footer id="socialmedia">
+      <div class="end">
+        <h2>Kontak</h2>
+        <ul class="social">
+          <li><a class="arrow-link" href="https://github.com/4jeeh">GitHub</a></li>
+          <li><a class="arrow-link" href="https://www.instagram.com/jiddan.all/">Instagram</a></li>
+          <li><a class="arrow-link" href="https://www.tiktok.com/@anaknyabapakaliii">TikTok</a></li>
         </ul>
       </div>
-    </header>
-
-    <section id="home" class="home">
-      <div class="container">
-        <div class="profile" data-aos="zoom-in-up">
-          <div class="profile-avatar-wrapper">
-            <img
-              class="rounded-circle profileImage"
-              src="image/profileImage.jpg"
-              alt="Jiddan Ibnu Ali"
-              width="180"
-              height="180"
-              fetchpriority="high"
-            />
-          </div>
-          <span class="hero-chip">
-            <i class="fa-solid fa-code"></i> Information Systems
-          </span>
-          <h2>Jiddan Ibnu Ali</h2>
-          <h4>Surabaya State University Information Systems Student</h4>
-          <div class="hero-actions">
-            <a href="#biodata" class="btn-patriot">Explore Biodata</a>
-            <a href="#bekasi" class="btn-amber-outline">Discover Bekasi</a>
-          </div>
-        </div>
+      <div class="colophon">
+        <a class="wordmark" href="index.html">Jiddan Journey</a>
+        <a class="back" href="#home">Kembali ke atas</a>
       </div>
-    </section>
-
-    <svg
-      class="section-wave"
-      xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 1440 320"
-    >
-      <path
-        fill="#1E293B"
-        fill-opacity="1"
-        d="M0,96L48,85.3C96,75,192,53,288,80C384,107,480,181,576,202.7C672,224,768,192,864,202.7C960,213,1056,267,1152,266.7C1248,267,1344,213,1392,186.7L1440,160L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
-      ></path>
-    </svg>
-
-    <section id="biodata" class="biodata">
-      <div class="container text-center">
-        <h1 class="section-heading text-center" data-aos="fade-down">
-          BIODATA
-        </h1>
-        <div class="row g-4 align-items-stretch" data-aos="fade-up">
-          <div class="col-lg-4 col-md-12">
-            <div class="biodata-card">
-              <div class="biodata-card-header">
-                <span class="biodata-icon">
-                  <i class="fa-solid fa-user-astronaut"></i>
-                </span>
-                <h3 class="biodata-card-title">About Me</h3>
-              </div>
-              <p class="biodata-text">
-                Hello, my name is Jiddan Ibnu Ali. I was born on 23 January 2006
-                in Bekasi. I am a student at Surabaya State University with a
-                passion for IT. Throughout my journey, I strive to inspire and
-                contribute positively, both individually and as part of a team. I
-                believe that every small step can lead to significant change.
-                Additionally, I enjoy solving problems, which helps me stay
-                balanced and creative. Let’s create something amazing together!
-              </p>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-12">
-            <div class="biodata-card">
-              <div class="biodata-card-header">
-                <span class="biodata-icon">
-                  <i class="fa-solid fa-graduation-cap"></i>
-                </span>
-                <h3 class="biodata-card-title">Education Journey</h3>
-              </div>
-              <ul class="education-timeline">
-                <li class="timeline-step">
-                  <span class="timeline-dot">
-                    <i class="fa-solid fa-school"></i>
-                  </span>
-                  <span class="timeline-level">ELEMENTARY SCHOOL</span>
-                  <p class="timeline-school">
-                    DARURRAHMAN ISLAMIC ELEMENTARY SCHOOL
-                  </p>
-                </li>
-                <li class="timeline-step">
-                  <span class="timeline-dot">
-                    <i class="fa-solid fa-book-open"></i>
-                  </span>
-                  <span class="timeline-level">JUNIOR HIGH SCHOOL</span>
-                  <p class="timeline-school">
-                    AL-MUSTHAFAWIYAH ISLAMIC JUNIOR HIGH SCHOOL
-                  </p>
-                </li>
-                <li class="timeline-step">
-                  <span class="timeline-dot">
-                    <i class="fa-solid fa-award"></i>
-                  </span>
-                  <span class="timeline-level">SENIOR HIGH SCHOOL</span>
-                  <p class="timeline-school">SENIOR HIGH SCHOOL 12 BEKASI</p>
-                </li>
-                <li class="timeline-step current">
-                  <span class="timeline-dot">
-                    <i class="fa-solid fa-graduation-cap"></i>
-                  </span>
-                  <span class="timeline-level">UNIVERSITY</span>
-                  <p class="timeline-school">SURABAYA STATE UNIVERSITY</p>
-                </li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-12">
-            <div class="biodata-card">
-              <div class="biodata-card-header">
-                <span class="biodata-icon amber">
-                  <i class="fa-solid fa-quote-left"></i>
-                </span>
-                <h3 class="biodata-card-title">Life Motto</h3>
-              </div>
-              <div class="quote-box">
-                “Nobody is gonna hit as hard as life, but it ain’t how hard you
-                can hit. It’s how hard you can get hit and keep moving forward.
-                It’s how much you can take, and keep moving forward. That’s how
-                winning is done. -Rocky Balboa”
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="bekasi" class="bekasi">
-      <div class="container text-center">
-        <h1 class="section-heading text-center" data-aos="fade-down">BEKASI</h1>
-        <div class="container text-center card-container">
-          <div class="row g-4 justify-content-center">
-            <div class="col-lg-4 col-md-6">
-              <div class="card" data-aos="fade-right">
-                <img
-                  src="image/monumentImage.jpeg"
-                  class="card-img-top"
-                  alt="Bekasi Profile Monument"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <div class="card-body">
-                  <h5 class="card-title">PROFILE</h5>
-                  <a href="profile.html">
-                    <button type="button" class="btn btn-outline-info">
-                      Go To Profile
-                    </button>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="col-lg-4 col-md-6">
-              <div class="card" data-aos="zoom-in">
-                <img
-                  src="image/food1Image.jpg"
-                  class="card-img-top"
-                  alt="Traditional Bekasi Food"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <div class="card-body">
-                  <h5 class="card-title">FOOD</h5>
-                  <a href="food.html">
-                    <button type="button" class="btn btn-outline-info">
-                      Go To Food
-                    </button>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="col-lg-4 col-md-6">
-              <div class="card" data-aos="fade-left">
-                <img
-                  src="image/destination1Image.jpg"
-                  class="card-img-top"
-                  alt="Summarecon Bekasi Landmark"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <div class="card-body">
-                  <h5 class="card-title">DESTINATION</h5>
-                  <a href="destination.html">
-                    <button type="button" class="btn btn-outline-info">
-                      Go To Destination
-                    </button>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <svg
-      class="section-wave"
-      xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 1440 320"
-    >
-      <path
-        fill="#1E293B"
-        fill-opacity="1"
-        d="M0,160L48,170.7C96,181,192,203,288,181.3C384,160,480,96,576,106.7C672,117,768,203,864,202.7C960,203,1056,117,1152,106.7C1248,96,1344,160,1392,192L1440,224L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
-      ></path>
-    </svg>
-
-    <section id="socialmedia" class="footer text-center">
-      <div class="container">
-        <h1 class="section-heading text-center">SOCIAL MEDIA</h1>
-        <div class="container text-center socialmedia">
-          <a
-            href="https://www.instagram.com/jiddan.all?igsh=eGU2ZXZtbjVmYjQy&utm_source=qr"
-            aria-label="Instagram"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <i class="fab fa-instagram"></i>
-          </a>
-          <a
-            href="https://www.tiktok.com/@anaknyabapakaliii?_t=8q9RzKYO5kw&_r=1"
-            aria-label="TikTok"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <i class="fab fa-tiktok"></i>
-          </a>
-        </div>
-        <p class="text-center copyright">Created by Jiddan Ibnu Ali</p>
-      </div>
-    </section>
-
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-      crossorigin="anonymous"
-    ></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-      AOS.init({ duration: 750, once: true });
-    </script>
+    </footer>
   </body>
 </html>

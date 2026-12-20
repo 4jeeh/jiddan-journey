@@ -1,0 +1,384 @@
+@font-face {
+  font-family: "Young Serif";
+  src: url("../fonts/young-serif.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  src: url("../fonts/source-serif-4.woff2") format("woff2");
+  font-weight: 200 900;
+  font-display: swap;
+}
+
+:root {
+  --paper: #eeecea;
+  --stone: #e4e1dd;
+  --ink: #333231;
+  --green: #244c40;
+  --note: #56514c;
+  --gutter: clamp(1.25rem, 4.167vw, 5rem);
+  --space: clamp(4rem, 8vw, 9rem);
+  --measure: 90rem;
+  --title: "Young Serif", georgia, serif;
+  --body: "Source Serif 4", georgia, serif;
+  --intro: clamp(1.19rem, 1rem + 0.64vw, 1.65rem);
+  --small: clamp(1rem, 1.25vw, 1.2rem);
+  --reading: clamp(1.0625rem, 1.32vw, 1.31rem);
+  --brand: clamp(1.3rem, 1.6vw, 1.75rem);
+  --ease: cubic-bezier(0.2, 0.7, 0.24, 1);
+
+  color: var(--ink);
+  background: var(--paper);
+  font: 400 100%/1.55 var(--body);
+  scroll-padding-top: 1.5rem;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body, h1, h2, h3, p, ul, ol, figure, blockquote {
+  margin: 0;
+}
+
+body {
+  font-size: var(--reading);
+}
+
+h1, h2, h3, .brand, .wordmark {
+  font-family: var(--title);
+  font-weight: 400;
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+h2 {
+  font-size: clamp(2.1rem, 4.5vw, 4.75rem);
+}
+
+h3 {
+  font-size: clamp(1.55rem, 2.55vw, 2.8rem);
+}
+
+img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+}
+
+p {
+  max-inline-size: 52ch;
+  text-wrap: pretty;
+}
+
+p + p {
+  margin-top: 1em;
+}
+
+ul, ol {
+  list-style: none;
+  padding: 0;
+}
+
+button, summary, a {
+  color: var(--green);
+  text-underline-offset: 0.22em;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+button {
+  font: inherit;
+  padding: 0;
+  background: none;
+  border: none;
+}
+
+button, nav a, .action, .teaser, .arrow-link, footer a, summary {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  font-weight: 550;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 3px solid currentcolor;
+  outline-offset: 5px;
+}
+
+main:focus {
+  outline: none;
+}
+
+::selection {
+  color: var(--ink);
+  background: #f4cda8;
+}
+
+.skip {
+  position: absolute;
+  inset: 1rem auto auto 1rem;
+  z-index: 3;
+  background: var(--green);
+  padding: 1rem;
+  color: white;
+  outline-offset: -6px;
+}
+
+.skip:not(:focus) {
+  clip-path: inset(50%);
+}
+
+.masthead {
+  position: relative;
+  z-index: 2;
+  padding: 0.6rem var(--gutter);
+  background: var(--paper);
+}
+
+.masthead nav, #navigation, .colophon {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.brand {
+  font-size: var(--brand);
+  letter-spacing: -0.045em;
+}
+
+.menu {
+  justify-content: flex-end;
+  gap: 0.6rem;
+  min-width: 5rem;
+}
+
+.menu::after, summary::after {
+  content: "";
+  width: 0.52em;
+  height: 0.52em;
+  border: solid currentcolor;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-12%) rotate(45deg);
+}
+
+.menu[aria-expanded="true"]::after, details[open] summary::after {
+  transform: translateY(18%) rotate(225deg);
+}
+
+#navigation {
+  flex-basis: 100%;
+  gap: 0.4rem;
+  font-size: 1rem;
+}
+
+nav :where(#navigation) a {
+  font-weight: 500;
+}
+
+.menu[hidden], .menu:where(:not([hidden]))[aria-expanded="false"] + #navigation {
+  display: none;
+}
+
+.menu[aria-expanded="true"] + #navigation {
+  position: absolute;
+  inset: 100% 0 auto;
+  padding: 0 var(--gutter) 1rem;
+  background: var(--paper);
+  flex-flow: column nowrap;
+  align-items: stretch;
+  font-size: 1.25rem;
+}
+
+.menu[aria-expanded="true"] + :where(#navigation) > :any-link {
+  min-height: 48px;
+}
+
+.action {
+  padding: 0.8rem 1.5rem;
+  background: var(--green);
+  color: white;
+  gap: 1.45rem;
+  font-size: var(--reading);
+  line-height: 1.5;
+}
+
+.action:focus-visible {
+  outline-color: var(--green);
+}
+
+.arrow-link, .back {
+  gap: 0.58em;
+}
+
+.arrow-link::after, .teaser::after, .action::after, .back::after {
+  content: "";
+  flex: none;
+  width: 1.18em;
+  height: 1em;
+  background: currentcolor;
+  clip-path: polygon(0 45%, 83% 45%, 50% 7%, 56% 0, 100% 50%, 56% 100%, 50% 93%, 83% 55%, 0 55%);
+}
+
+.down::after {
+  rotate: 90deg;
+}
+
+.back::after {
+  rotate: -90deg;
+}
+
+.arrow-link[href^="https"]::after {
+  rotate: -45deg;
+  width: 1em;
+  height: 0.85em;
+}
+
+summary {
+  display: flex;
+  gap: 1em;
+  justify-content: space-between;
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+footer {
+  background: var(--green);
+  color: var(--paper);
+  padding: var(--space) var(--gutter) 1.25rem;
+}
+
+footer a {
+  color: inherit;
+}
+
+.end, .colophon {
+  margin-inline: auto;
+  max-width: var(--measure);
+}
+
+.social {
+  margin: 1.5rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+}
+
+.colophon {
+  margin-top: var(--space);
+  font-size: var(--small);
+  gap: 0.25rem 1rem;
+}
+
+.wordmark {
+  font-size: var(--brand);
+}
+
+:where(#navigation) a[aria-current], nav a:hover:where(:not(.brand)), summary:hover, footer a:hover, .arrow-link:hover, .teaser:hover span {
+  text-decoration: underline;
+  text-decoration-thickness: 0.08em;
+}
+
+:is(a, button):hover {
+  text-decoration-thickness: 0.11em;
+}
+
+.action:hover {
+  background: #14382e;
+}
+
+@media (width >= 42rem) {
+  .end {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .social {
+    margin: 0;
+    column-gap: 2rem;
+  }
+}
+
+@media (width >= 56rem) {
+  .masthead {
+    position: absolute;
+    width: 50%;
+    inset: 0 auto auto 0;
+    padding-block: clamp(1rem, 3.1svh, 3rem);
+  }
+}
+
+@media (42rem <= width < 56rem), (width >= 70rem) {
+  .menu:not([hidden]) {
+    display: none;
+  }
+
+  .masthead #navigation,
+  .masthead .menu[aria-expanded] + #navigation {
+    animation: none;
+    display: flex;
+    position: static;
+    flex-flow: row wrap;
+    flex-basis: auto;
+    padding: 0;
+    gap: clamp(1.1rem, 1.89vw, 2rem);
+    font-size: clamp(1.0625rem, 1.25vw, 1.25rem);
+    align-items: center;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  .action, button, .menu::after, summary::after, .arrow-link::after, .teaser::after, .action::after, .back::after {
+    transition: transform 220ms var(--ease);
+  }
+
+  .action:active, button:active {
+    transform: scale(0.97);
+  }
+
+  :is(.arrow-link, .teaser, .action, .back):is(:hover, :focus-visible)::after {
+    transform: translateX(0.24em);
+  }
+
+  @keyframes open-page {
+    from { opacity: 0.92; transform: translateX(-0.45rem); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+
+  h1, .intro p, .intro .action, .journal-title p, .cover .teaser, .topics a, .menu[aria-expanded="true"] + #navigation, details[open] blockquote {
+    animation: open-page 380ms var(--ease);
+  }
+
+  @keyframes develop {
+    from { opacity: 0.72; }
+    to { opacity: 1; }
+  }
+
+  .portrait, .journal-cover img {
+    animation: develop 560ms var(--ease);
+  }
+
+  @supports (animation-timeline: view()) {
+    .screen, .city > img, .story img {
+      animation: develop linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 45%;
+    }
+  }
+
+  @view-transition {
+    navigation: auto;
+  }
+}

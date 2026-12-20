@@ -1,0 +1,317 @@
+.portrait {
+  height: min(93vw, 43svh);
+  object-fit: cover;
+  object-position: 58% 40%;
+}
+
+.cover, .bio, .city > div {
+  padding: 2rem var(--gutter);
+}
+
+.intro h1 {
+  font-size: clamp(2.3rem, 11.8vw, 6rem);
+  line-height: 0.99;
+  margin-left: -0.034em;
+}
+
+.intro p {
+  font-size: var(--intro);
+  line-height: 1.38;
+  margin-top: 1rem;
+  max-width: 32.5rem;
+  text-wrap: balance;
+}
+
+.intro .action {
+  margin-top: 1.5rem;
+}
+
+.teaser {
+  display: flex;
+  gap: clamp(0.8rem, 1.5vw, 1.6rem);
+  font: 400 clamp(1.125rem, 1.6vw, 1.75rem)/1.24 var(--title);
+  text-wrap: balance;
+  letter-spacing: -0.025em;
+}
+
+.teaser img {
+  width: clamp(4.25rem, 7.7vw, 9rem);
+  aspect-ratio: 1.5;
+  object-fit: cover;
+}
+
+.teaser small {
+  display: block;
+  font: 400 var(--small)/1.5 var(--body);
+  color: var(--note);
+  letter-spacing: normal;
+}
+
+.teaser::after {
+  margin-left: auto;
+}
+
+.cover .teaser {
+  margin-top: 2.75rem;
+}
+
+.bio {
+  background: var(--stone);
+  padding-block: var(--space);
+}
+
+.bio h2 {
+  max-width: 13ch;
+}
+
+.bio > p:where(:first-of-type), .bio h3, .bio details {
+  margin-top: 1.75rem;
+}
+
+.bio h3 {
+  font-size: var(--intro);
+}
+
+.education {
+  margin-top: 1em;
+}
+
+.education li {
+  position: relative;
+  padding-left: 1.5em;
+  margin-bottom: 0.6em;
+}
+
+.education li::before {
+  position: absolute;
+  left: 0;
+  content: "→";
+  color: var(--green);
+}
+
+blockquote {
+  margin-block: 1.2rem 0.75rem;
+  font-size: var(--intro);
+  line-height: 1.4;
+}
+
+.projects {
+  margin: var(--space) auto;
+  max-width: calc(var(--measure) + var(--gutter) * 2);
+  padding-inline: var(--gutter);
+}
+
+.projects h2 {
+  margin-bottom: clamp(2rem, 4vw, 4.5rem);
+}
+
+.project {
+  display: grid;
+  gap: clamp(1.6rem, 4.5vw, 5rem);
+  align-items: center;
+}
+
+.project + .project {
+  margin-top: var(--space);
+}
+
+.project p, .city p {
+  margin-block: 1em;
+}
+
+.tools {
+  font-size: var(--small);
+  color: var(--note);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.4em;
+}
+
+.screen {
+  display: block;
+  position: relative;
+  cursor: zoom-in;
+  overflow: hidden;
+}
+
+.screen::after {
+  position: absolute;
+  content: "+";
+  font: 400 1.6rem/1 var(--body);
+  background: var(--green);
+  color: white;
+  inset: auto 0 0 auto;
+  padding: 0.4rem 0.8rem;
+}
+
+dialog {
+  width: fit-content;
+  padding: 0;
+  color: var(--ink);
+  background: var(--paper);
+  border: 0;
+  max-width: 96vw;
+  max-height: 94svh;
+}
+
+dialog::backdrop {
+  background: rgb(16 22 20 / 85%);
+}
+
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+.viewer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.25rem 1.25rem;
+}
+
+.viewer p {
+  font-family: var(--title);
+}
+
+.viewer button {
+  padding: 0 0.4rem;
+  outline-offset: 0;
+}
+
+.preview img {
+  width: auto;
+  max-width: 96vw;
+  max-height: calc(94svh - 3.5rem);
+}
+
+.city {
+  background: var(--stone);
+}
+
+.city > div {
+  padding-block: clamp(3rem, 6vw, 7rem);
+}
+
+.city > img {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center 84%;
+}
+
+.routes {
+  display: grid;
+  gap: 1rem;
+  margin-top: clamp(2.25rem, 4vw, 4rem);
+}
+
+@media (width < 23rem) {
+  .teaser small {
+    font-size: 0.9rem;
+  }
+
+  .cover .teaser img {
+    display: none;
+  }
+}
+
+@media (width >= 42rem) {
+  .cover {
+    padding-block: 3rem;
+  }
+
+  .bio, .city > div {
+    padding-inline: max(var(--gutter), (100% - 40rem) / 2);
+  }
+}
+
+@media (width >= 56rem) {
+  .opening {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto 1fr;
+    align-items: start;
+  }
+
+  .portrait {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    position: sticky;
+    top: 0;
+    height: 100svh;
+    object-position: 58% center;
+  }
+
+  .cover {
+    display: flex;
+    flex-direction: column;
+    min-height: max(100svh, 42rem);
+    padding-block: clamp(6.5rem, 11svh, 9rem) clamp(2rem, 4svh, 5rem);
+  }
+
+  .intro {
+    margin-block: auto;
+    padding-block: 2rem clamp(2rem, 8.5svh, 5rem);
+  }
+
+  .intro h1 {
+    font-size: clamp(5.5rem, 9.375vw, min(13rem, 17svh));
+    line-height: 0.93;
+  }
+
+  .intro h1 span {
+    display: block;
+  }
+
+  .intro p {
+    margin-top: 2rem;
+  }
+
+  .intro .action {
+    margin-top: 2.125rem;
+  }
+
+  .cover .teaser {
+    margin: 0;
+  }
+
+  .bio, .city > div {
+    padding-inline: var(--gutter);
+  }
+
+  .project {
+    grid-template-columns: 4fr 5.5fr;
+  }
+
+  .project:first-of-type .screen {
+    grid-area: 1 / 2;
+  }
+
+  .project + .project {
+    grid-template-columns: 5.5fr 4fr;
+  }
+
+  .city {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+
+  .city > img {
+    height: 100%;
+    min-height: 0;
+    object-position: 50% 60%;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .screen img {
+    transition: transform 400ms var(--ease);
+  }
+
+  .screen:is(:focus-visible, :hover) img {
+    transform: scale(1.025);
+  }
+}

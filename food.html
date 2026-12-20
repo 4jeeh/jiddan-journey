@@ -1,179 +1,201 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Food — Culinary Delights of Bekasi | Jiddan Ibnu Ali</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
-      crossorigin="anonymous"
-    />
-    <link rel="stylesheet" href="css/food.css" />
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kuliner Bekasi · Jiddan Journey</title>
+    <meta
+      name="description"
+      content="Empat hidangan yang dikenal di Bekasi. Kenali kuah hitam gabus pucung, lapisan gula dongkal, cetakan kue rangi dan pedasnya sop janda."
+    >
+    <meta name="theme-color" content="#eeecea">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:site_name" content="Jiddan Journey">
+    <meta property="og:title" content="Kuliner Bekasi · Jiddan Journey">
+    <meta
+      property="og:description"
+      content="Empat hidangan yang dikenal di Bekasi. Kenali kuah hitam gabus pucung, lapisan gula dongkal, cetakan kue rangi dan pedasnya sop janda."
+    >
+    <meta property="og:image" content="images/share-food.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Kuliner Bekasi · Jiddan Journey">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/site.css">
+    <link rel="stylesheet" href="css/journal.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Kuliner Bekasi · Jiddan Journey",
+        "inLanguage": "id",
+        "description": "Empat hidangan yang dikenal di Bekasi. Kenali kuah hitam gabus pucung, lapisan gula dongkal, cetakan kue rangi dan pedasnya sop janda.",
+        "author": {
+          "@type": "Person",
+          "name": "Jiddan Ibnu Ali"
+        }
+      }
+    </script>
   </head>
-  <body>
-    <header class="site-navbar fixed-top">
-      <div class="navbar-inner">
-        <a class="brand-profile" href="index.html">
-          <img
-            src="image/profileImage.jpg"
-            alt="Jiddan Ibnu Ali"
-            class="brand-avatar"
-            width="36"
-            height="36"
-          />
-          <span>Jiddan Ibnu Ali</span>
-        </a>
-        <ul class="nav nav-underline justify-content-end mb-0">
-          <li class="nav-item">
-            <a class="nav-link" href="index.html">Home</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="index.html#biodata">Biodata</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="index.html#bekasi">Bekasi</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="profile.html">Profile</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="food.html">Food</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="destination.html">Destination</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="index.html#socialmedia">Social Media</a>
-          </li>
-        </ul>
-      </div>
+  <body id="home" class="journal food">
+    <a class="skip" href="#konten">Lewati navigasi</a>
+    <header class="masthead">
+      <nav aria-label="Navigasi utama">
+        <a class="brand" href="index.html">Jiddan Journey</a>
+        <button class="menu" type="button" aria-expanded="false" aria-controls="navigation" hidden>
+          Menu
+        </button>
+        <div id="navigation">
+          <a href="index.html#biodata">Tentang</a>
+          <a href="index.html#proyek">Proyek</a>
+          <a href="profile.html">Bekasi</a>
+          <a href="#socialmedia">Kontak</a>
+        </div>
+      </nav>
     </header>
-
-    <section>
-      <div class="container text-center card-container">
-        <div class="page-header" data-aos="fade-down">
-          <span class="page-badge">Culinary Heritage</span>
-          <h1 class="page-title">Traditional Bekasi Food</h1>
-          <p class="page-subtitle">
-            Authentic Betawi and Bekasi delicacies rich in spices and local
-            tradition.
+    <script src="site.js"></script>
+    <main id="konten" tabindex="-1">
+      <div class="journal-cover">
+        <div class="journal-title">
+          <h1>Kuliner Bekasi</h1>
+          <p>
+            Gula merah pada dongkal tersembunyi di antara lapisan tepung beras. Di kue rangi, gulanya
+            justru disiram di atasnya.
           </p>
         </div>
-
-        <div class="row g-4 justify-content-center">
-          <div class="col-md-6">
-            <div
-              class="card mx-auto"
-              data-aos="fade-up"
-              data-aos-duration="750"
-            >
-              <img
-                src="image/food2Image.jpeg"
-                class="card-img-top"
-                alt="Sayur Gabus Pucung"
-                loading="lazy"
-                decoding="async"
-              />
-              <div class="card-body">
-                <h5 class="card-title text-center">Sayur Gabus Pucung</h5>
-                <p class="card-text">
-                  Sayur Gabus Pucung is a traditional Betawi dish consisting of
-                  cork fish cooked in a thick black sauce, resulting from the
-                  use of kluwak (pucung).
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6">
-            <div
-              class="card mx-auto"
-              data-aos="fade-up"
-              data-aos-duration="850"
-            >
-              <img
-                src="image/food3Image.jpeg"
-                class="card-img-top"
-                alt="Kue Dongkal"
-                loading="lazy"
-                decoding="async"
-              />
-              <div class="card-body">
-                <h5 class="card-title text-center">Kue Dongkal</h5>
-                <p class="card-text">
-                  Kue Dongkal is a traditional Betawi cake made from rice flour
-                  steamed with palm sugar.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6">
-            <div
-              class="card mx-auto"
-              data-aos="fade-up"
-              data-aos-duration="950"
-            >
-              <img
-                src="image/food4Image.jpeg"
-                class="card-img-top"
-                alt="Kue Rangi"
-                loading="lazy"
-                decoding="async"
-              />
-              <div class="card-body">
-                <h5 class="card-title text-center">Kue Rangi</h5>
-                <p class="card-text">
-                  Kue Rangi is a traditional Betawi cake made from a mixture of
-                  sago flour and grated coconut.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-md-6">
-            <div
-              class="card mx-auto"
-              data-aos="fade-up"
-              data-aos-duration="1050"
-            >
-              <img
-                src="image/food5Image.jpeg"
-                class="card-img-top"
-                alt="Sop Janda"
-                loading="lazy"
-                decoding="async"
-              />
-              <div class="card-body">
-                <h5 class="card-title text-center">Sop Janda</h5>
-                <p class="card-text">
-                  Sop Janda is a spicy Indonesian soup dish usually made from
-                  beef or beef ribs.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
+        <img
+          src="images/etalase-1920.webp"
+          srcset="
+            images/etalase-640.webp   640w,
+            images/etalase-1200.webp 1200w,
+            images/etalase-1920.webp 1920w
+          "
+          sizes="(min-width: 56rem) 50vw, 100vw"
+          width="1920"
+          height="1080"
+          alt="Aneka jajanan ditata berjajar di etalase makanan."
+          fetchpriority="high"
+        >
       </div>
-    </section>
-
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-      crossorigin="anonymous"
-    ></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-      AOS.init({ duration: 750, once: true });
-    </script>
+      <nav class="topics" aria-label="Daftar isi">
+        <a href="#gabus-pucung">Sayur gabus pucung</a>
+        <a href="#dongkal">Kue dongkal</a>
+        <a href="#rangi">Kue rangi</a>
+        <a href="#sop-janda">Sop janda</a>
+      </nav>
+      <article class="story" id="gabus-pucung">
+        <h2>Sayur gabus pucung</h2>
+        <figure>
+          <img
+            src="images/gabus-pucung-900.webp"
+            srcset="images/gabus-pucung-480.webp 480w, images/gabus-pucung-900.webp 900w"
+            sizes="(min-width: 90rem) 700px, (min-width: 56rem) 47vw, 92vw"
+            width="900"
+            height="600"
+            alt="Ikan gabus dalam kuah hitam dengan potongan cabai merah."
+            loading="lazy"
+            decoding="async"
+          >
+          <figcaption>Warna hitam dari pucung.</figcaption>
+        </figure>
+        <div>
+          <p>
+            Kalau melihat sepiring gabus pucung, yang paling dulu tampak justru kuahnya. Pekat, hampir
+            hitam. Warnanya berasal dari kluwek, yang juga disebut pucung.
+          </p>
+          <p>Di dalam kuah itu ada potongan ikan gabus. Hidangan Betawi ini juga dikenal di Bekasi.</p>
+        </div>
+      </article>
+      <article class="story" id="dongkal">
+        <h2>Kue dongkal</h2>
+        <figure>
+          <img
+            src="images/kukusan-900.webp"
+            srcset="images/kukusan-480.webp 480w, images/kukusan-900.webp 900w"
+            sizes="(min-width: 90rem) 700px, (min-width: 56rem) 47vw, 92vw"
+            width="900"
+            height="600"
+            alt="Dongkal berbentuk kerucut dengan lapisan gula merah di sebelah kukusan anyaman."
+            loading="lazy"
+            decoding="async"
+          >
+          <figcaption>Dongkal dan kukusan anyaman.</figcaption>
+        </figure>
+        <div>
+          <p>
+            Dari luar, dongkal tampak seperti kerucut putih. Begitu dipotong, terlihat garis-garis gula
+            merah di antara lapisan tepung beras.
+          </p>
+          <p>Adonannya dikukus. Bentuk kerucutnya mengikuti kukusan anyaman di sampingnya.</p>
+        </div>
+      </article>
+      <article class="story" id="rangi">
+        <h2>Kue rangi</h2>
+        <figure>
+          <img
+            src="images/rangi-900.webp"
+            srcset="images/rangi-480.webp 480w, images/rangi-900.webp 900w"
+            sizes="(min-width: 90rem) 700px, (min-width: 56rem) 47vw, 92vw"
+            width="900"
+            height="675"
+            alt="Kue rangi di atas cetakan logam dengan gula merah di bagian tengah."
+            loading="lazy"
+            decoding="async"
+          >
+          <figcaption>Kue rangi di cetakan.</figcaption>
+        </figure>
+        <div>
+          <p>
+            Sama-sama memakai gula merah, rangi dan dongkal punya tekstur berbeda. Rangi dibuat dari
+            parutan kelapa dan tepung sagu yang dipanggang di cetakan.
+          </p>
+          <p>Bagian yang menempel di cetakan jadi garing. Gula merahnya dituang di atas kue.</p>
+        </div>
+      </article>
+      <article class="story" id="sop-janda">
+        <h2>Sop janda</h2>
+        <figure class="vertical">
+          <img
+            src="images/sop-janda-506.webp"
+            width="506"
+            height="900"
+            alt="Semangkuk sop daging dengan cabai, wortel, dan potongan sayur."
+            loading="lazy"
+            decoding="async"
+          >
+          <figcaption>Cabai di antara potongan daging dan sayur.</figcaption>
+        </figure>
+        <div>
+          <p>
+            Setelah dua kue manis, giliran semangkuk sop pedas. Sop janda biasanya memakai daging atau
+            iga sapi.
+          </p>
+          <p>
+            Kuahnya jauh lebih terang daripada gabus pucung. Di antara potongan sayur dan daging, ada
+            cabai yang memberi rasa pedas.
+          </p>
+        </div>
+      </article>
+      <nav aria-label="Bacaan lain di Bekasi" class="more">
+        <a class="arrow-link" href="destination.html">Destinasi</a>
+          <a class="arrow-link" href="profile.html">Cerita Bekasi</a>
+      </nav>
+    </main>
+    <footer id="socialmedia">
+      <div class="end">
+        <h2>Kontak</h2>
+        <ul class="social">
+          <li><a class="arrow-link" href="https://github.com/4jeeh">GitHub</a></li>
+          <li><a class="arrow-link" href="https://www.instagram.com/jiddan.all/">Instagram</a></li>
+          <li><a class="arrow-link" href="https://www.tiktok.com/@anaknyabapakaliii">TikTok</a></li>
+        </ul>
+      </div>
+      <div class="colophon">
+        <a class="wordmark" href="index.html">Jiddan Journey</a>
+        <a class="back" href="#home">Kembali ke atas</a>
+      </div>
+    </footer>
   </body>
 </html>
